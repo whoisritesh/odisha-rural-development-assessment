@@ -1,0 +1,13 @@
+Indicator,PCA_Weight
+edu_women_10yr_school,0.1103
+edu_women_literacy,0.1098
+infra_electricity,0.1039
+nutr_stunting,0.0948
+nutr_underweight,0.0906
+soc_child_marriage,0.0827
+infra_clean_fuel,0.0824
+health_anc_4visits,0.0824
+infra_sanitation,0.0802
+health_inst_births,0.079
+health_full_vacc,0.0542
+infra_water,0.0299
